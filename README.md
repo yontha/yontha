@@ -8,5 +8,3 @@
   <img src="https://img.shields.io/badge/Hyprland-101010?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland">
   <img src="https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
-
-<p align="center"><code>Sen mi yoksa davan mı yüreksiz?</code></p>
