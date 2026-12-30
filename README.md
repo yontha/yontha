@@ -6,4 +6,4 @@ shell   Bash
 editor  VSCodium · Lite XL
 ```
 
-[yontha.is-a.dev](https://yontha.is-a.dev/) · [heybe](https://yontha.is-a.dev/heybe/)
+[yontha.is-a.dev](https://yontha.tr/) · [heybe](https://yontha.tr/heybe/)
