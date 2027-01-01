@@ -8,6 +8,8 @@ ENVIRONMENT
     Arch Linux, Hyprland, Quickshell, Alacritty + tmux, Bash, VSCodium, Lite XL
 
 PROJECTS
+    sysinfo     minimalist C11 Linux system summary utility
+    dusize      single-file C11 Linux disk usage scanner
     netping     single-file C11 TCP/ICMP latency probe
     procnet     zero-dependency C11 Linux socket viewer
     mini-dig    single-file DNS & DNSSEC auditing CLI in C
