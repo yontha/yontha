@@ -8,6 +8,7 @@ ENVIRONMENT
     Arch Linux, Hyprland, Quickshell, Alacritty + tmux, Bash, VSCodium, Lite XL
 
 PROJECTS
+    jrnl        Minimalist encrypted multi-journal CLI tool written in C11 with libsodium
     pkt         Zero-dependency minimalist C11 Linux packet sniffer (AF_PACKET)
     sysinfo     minimalist C11 Linux system summary utility
     dusize      single-file C11 Linux disk usage scanner
